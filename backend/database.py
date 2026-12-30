@@ -6,7 +6,7 @@ from pathlib import Path
 from typing import Any, Dict, List, Optional
 
 BASE_DIR = Path(__file__).resolve().parent.parent
-DB_PATH = BASE_DIR / "nexora.db"
+DB_PATH = BASE_DIR / "neseligelecek.db"
 
 
 def get_connection() -> sqlite3.Connection:
@@ -134,7 +134,7 @@ def seed_if_empty(conn: sqlite3.Connection) -> None:
                 "End-to-end university placement in Engineering, CS & Business, blocked account setup, language planning, and housing support.",
                 "Komplette Bewerbungsbetreuung für Ingenieurwesen, Informatik & BWL inkl. Sperrkonto, Sprachplanung und Wohnungssuche.",
                 "إدارة كاملة للتقديم في تخصصات الهندسة والحاسوب والأعمال مع الحساب المغلق وتخطيط اللغة والسكن.",
-                "Nexora EduBridge Berlin & İstanbul", 1, 2450, "package", "4-8 Hafta", 96,
+                "Neşeligelecek EduBridge Berlin & İstanbul", 1, 2450, "package", "4-8 Hafta", 96,
                 json.dumps(["Üniversite Kabul", "Vize", "Burs", "Almanya", "Yurt Dışı"]), 4.9, "active", now
             ),
             (
@@ -147,7 +147,7 @@ def seed_if_empty(conn: sqlite3.Connection) -> None:
                 "Hands-on LLM engineering, data pipelines, automation, and executive AI strategy bootcamps for domestic and global corporate teams.",
                 "Praxisnahe LLM-, Daten- und Automatisierungstrainings sowie KI-Strategie-Workshops für nationale und internationale Teams.",
                 "برامج تدريبية عملية في نماذج اللغة والبيانات والأتمتة واستراتيجية الذكاء الاصطناعي لفرق الشركات محلياً وعالمياً.",
-                "Nexora Corporate Academy", 1, 6800, "package", "6 Hafta", 95,
+                "Neşeligelecek Corporate Academy", 1, 6800, "package", "6 Hafta", 95,
                 json.dumps(["Kurumsal Eğitim", "Yapay Zeka", "B2B", "Sertifikalı"]), 4.9, "active", now
             ),
             (
@@ -173,7 +173,7 @@ def seed_if_empty(conn: sqlite3.Connection) -> None:
                 "16-week intensive mentorship with real production deployments in Istanbul, Ankara & live online to launch global tech careers.",
                 "16-wöchiges Intensiv-Mentoring mit echten Produktionsprojekten für den Einstieg in globale Tech-Unternehmen.",
                 "برنامج مكثف لمدة 16 أسبوعاً مع مشاريع إنتاجية حقيقية وإرشاد مباشر للانطلاق في شركات التقنية العالمية.",
-                "Nexora Tech Campus", 1, 1450, "semester", "16 Hafta", 94,
+                "Neşeligelecek Tech Campus", 1, 1450, "semester", "16 Hafta", 94,
                 json.dumps(["Bootcamp", "Yazılım", "Yurt İçi", "Kariyer"]), 4.9, "active", now
             ),
             # TRADE (Domestic & International)
@@ -213,7 +213,7 @@ def seed_if_empty(conn: sqlite3.Connection) -> None:
                 "HS-code tariff analysis, verified buyer lead lists, export incentive grants, CE/FDA compliance, and trade finance structuring.",
                 "HS-Code-Zollanalyse, verifizierte Käuferlisten, Exportförderung, CE/FDA-Konformität und Handelsfinanzierung.",
                 "تحليل الرموز الجمركية وقوائم المشترين الموثقين وحوافز التصدير ومطابقة CE/FDA وتمويل التجارة.",
-                "Nexora Global Trade Desk", 1, 4200, "package", "2-4 Hafta", 97,
+                "Neşeligelecek Global Trade Desk", 1, 4200, "package", "2-4 Hafta", 97,
                 json.dumps(["Dış Ticaret", "GTİP", "Teşvik", "Pazar Analizi"]), 4.9, "active", now
             ),
             (
@@ -240,7 +240,7 @@ def seed_if_empty(conn: sqlite3.Connection) -> None:
                 "Multi-currency commerce, vendor/buyer portals, RFQ workflows, AI search & matching, and global payment gateways.",
                 "Mehrwährungs-Commerce, Anbieter-/Käuferportale, RFQ-Workflows, KI-Matching und globale Zahlungsgateways.",
                 "تجارة متعددة العملات، لوحات الموردين والمشترين، طلبات الأسعار، مطابقة بالذكاء الاصطناعي وبوابات دفع عالمية.",
-                "Nexora AI Engineering Lab", 1, 28500, "project", "8-12 Hafta", 99,
+                "Neşeligelecek AI Engineering Lab", 1, 28500, "project", "8-12 Hafta", 99,
                 json.dumps(["SaaS", "Pazaryeri", "AI", "Full-Stack", "Global"]), 5.0, "active", now
             ),
             (
@@ -253,7 +253,7 @@ def seed_if_empty(conn: sqlite3.Connection) -> None:
                 "KVKK & GDPR compliant 24/7 multilingual autonomous AI agents connected to internal docs, SAP, Salesforce, and ERP systems.",
                 "DSGVO- & KVKK-konforme mehrsprachige KI-Agenten mit direkter Anbindung an SAP, Salesforce und interne Dokumente.",
                 "وكلاء ذكاء اصطناعي متعددون للغات متوافقون مع GDPR وKVKK ومتصلون بأنظمة SAP وCRM ووثائق الشركة.",
-                "Nexora AI Engineering Lab", 1, 14500, "project", "4-6 Hafta", 98,
+                "Neşeligelecek AI Engineering Lab", 1, 14500, "project", "4-6 Hafta", 98,
                 json.dumps(["AI Agent", "RAG", "ERP", "Otomasyon", "KVKK/GDPR"]), 4.9, "active", now
             ),
             (
@@ -348,7 +348,7 @@ def seed_if_empty(conn: sqlite3.Connection) -> None:
         )
 
     settings_defaults = [
-        ("workspace_name", "NEXORA GLOBAL HQ"),
+        ("workspace_name", "Neşeligelecek"),
         ("default_currency", "USD"),
         ("active_role", "super_admin"),
         ("ai_provider", "built_in_hybrid"),

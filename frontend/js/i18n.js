@@ -1,5 +1,5 @@
-// NEXORA GLOBAL — 4-Language i18n Dictionary (TR, EN, DE, AR with RTL)
-window.NEXORA_I18N = {
+// Neşeligelecek — 4-Language i18n Dictionary (TR, EN, DE, AR with RTL)
+window.NESELIGELECEK_I18N = {
   tr: {
     dir: "ltr",
     brand_sub: "Global Eğitim • Ticaret • AI Yazılım",

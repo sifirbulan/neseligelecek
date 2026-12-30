@@ -1,4 +1,4 @@
-// NEXORA GLOBAL — Unified B2B/B2C Marketplace, AI Scope Engine & SaaS Application
+// Neşeligelecek — Unified B2B/B2C Marketplace, AI Scope Engine & SaaS Application
 const STATE = {
   lang: "tr",
   currency: "USD",
@@ -26,7 +26,7 @@ const PRESETS = {
   },
   edu_crm: {
     project_name: "EduBridge Global Admissions, Visa & AI Scholarship Portal",
-    client_name: "Nexora Education Group",
+    client_name: "Neşeligelecek Education Group",
     business_model: "EdTech LMS & Admissions Portal",
     region_scope: "international",
     delivery_speed: "fast_mvp",
@@ -49,8 +49,8 @@ const PRESETS = {
 };
 
 function t(key) {
-  const dict = window.NEXORA_I18N[STATE.lang] || window.NEXORA_I18N.tr;
-  return dict[key] || window.NEXORA_I18N.tr[key] || key;
+  const dict = window.NESELIGELECEK_I18N[STATE.lang] || window.NESELIGELECEK_I18N.tr;
+  return dict[key] || window.NESELIGELECEK_I18N.tr[key] || key;
 }
 
 function esc(str) {
@@ -94,7 +94,7 @@ async function api(path, options = {}) {
 
 // ---------- Language & Theme ----------
 function applyTranslations() {
-  const dict = window.NEXORA_I18N[STATE.lang] || window.NEXORA_I18N.tr;
+  const dict = window.NESELIGELECEK_I18N[STATE.lang] || window.NESELIGELECEK_I18N.tr;
   document.documentElement.lang = STATE.lang;
   document.documentElement.dir = dict.dir || "ltr";
 
@@ -696,7 +696,7 @@ function initAdvisorWelcome() {
   if (box.children.length > 0) return;
   box.innerHTML = `
     <div class="chat-bubble ai">
-      <strong>NEXORA AI Concierge</strong><br/>
+      <strong>Neşeligelecek AI Concierge</strong><br/>
       ${esc(t("advisor_subtitle"))}
     </div>`;
 }
@@ -745,11 +745,11 @@ async function jumpToMarketplaceAndRfq(listingId) {
 async function loadSettings() {
   const data = await api("/api/settings");
   STATE.settings = data.settings || {};
-  document.getElementById("setWorkspaceName").value = STATE.settings.workspace_name || "NEXORA GLOBAL";
+  document.getElementById("setWorkspaceName").value = STATE.settings.workspace_name || "Neşeligelecek";
   document.getElementById("setActiveRole").value = STATE.settings.active_role || "super_admin";
   document.getElementById("setDefaultCurrency").value = STATE.settings.default_currency || "USD";
   document.getElementById("setLlmModel").value = STATE.settings.llm_model || "gemini-2.5-flash";
-  document.getElementById("brandNameDisplay").textContent = STATE.settings.workspace_name || "NEXORA GLOBAL";
+  document.getElementById("brandNameDisplay").textContent = STATE.settings.workspace_name || "Neşeligelecek";
 
   const statusEl = document.getElementById("llmKeyStatus");
   statusEl.textContent = STATE.settings.llm_api_key_configured

@@ -221,7 +221,7 @@ async def _optional_llm_enhancement(
     try:
         lang_name = {"tr": "Turkish", "en": "English", "de": "German", "ar": "Arabic"}.get(lang, "Turkish")
         prompt = (
-            f"You are a Principal Solutions Architect at Nexora Global. Write a crisp 3-sentence executive "
+            f"You are a Principal Solutions Architect at Neşeligelecek. Write a crisp 3-sentence executive "
             f"architectural insight in {lang_name} for the software project '{project_name}'. "
             f"Brief: {description}. Focus on scalability, AI differentiation, and go-to-market execution."
         )
@@ -259,7 +259,7 @@ async def generate_software_scope(payload: Dict[str, Any], api_key: str = "", mo
         lang = "tr"
     t = LABELS[lang]
 
-    project_name = (payload.get("project_name") or "Nexora Custom AI Platform").strip()
+    project_name = (payload.get("project_name") or "Neşeligelecek Custom AI Platform").strip()
     description = (payload.get("description") or "").strip()
     business_model = payload.get("business_model", "B2B/B2C SaaS & Marketplace")
     region_scope = payload.get("region_scope", "global")
@@ -391,7 +391,7 @@ async def generate_software_scope(payload: Dict[str, Any], api_key: str = "", mo
     )
 
     llm_note = await _optional_llm_enhancement(api_key, model_name, project_name, description, lang, exec_summary)
-    ai_mode = "live_llm_hybrid" if llm_note else "nexora_deterministic_ai"
+    ai_mode = "live_llm_hybrid" if llm_note else "neseligelecek_deterministic_ai"
     if llm_note:
         exec_summary = f"{exec_summary} {llm_note}"
 

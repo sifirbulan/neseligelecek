@@ -17,7 +17,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 FRONTEND_DIR = BASE_DIR / "frontend"
 
 app = FastAPI(
-    title="NEXORA GLOBAL API",
+    title="Neşeligelecek API",
     description="AI-Powered Domestic & Global Education, Trade & Software B2B/B2C Marketplace and SaaS Platform",
     version="1.0.0",
 )
@@ -107,7 +107,7 @@ class SettingsUpdate(BaseModel):
 # ---------- Health & Dashboard KPIs ----------
 @app.get("/api/health")
 def health() -> Dict[str, Any]:
-    return {"status": "ok", "service": "NEXORA GLOBAL", "timestamp": datetime.now(timezone.utc).isoformat()}
+    return {"status": "ok", "service": "Neşeligelecek", "timestamp": datetime.now(timezone.utc).isoformat()}
 
 
 @app.get("/api/dashboard/summary")

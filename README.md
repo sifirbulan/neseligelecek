@@ -1,4 +1,4 @@
-# NEXORA GLOBAL — AI Destekli Global Eğitim, Ticaret & Yazılım B2B/B2C Platformu
+# Neşeligelecek — AI Destekli Global Eğitim, Ticaret & Yazılım B2B/B2C Platformu
 
 Yurt içi ve yurt dışı **Eğitim**, **Uluslararası Ticaret (İhracat/İthalat)** ve **Yapay Zeka Destekli Yazılım** hizmetlerini tek bir **B2B/B2C Pazaryeri** ve **SaaS Yönetim Paneli** altında birleştiren, 4 dilli (**TR / EN / DE / AR + RTL**) canlıya hazır web uygulaması.
 
@@ -20,6 +20,6 @@ Yurt içi ve yurt dışı **Eğitim**, **Uluslararası Ticaret (İhracat/İthala
 
 ## Docker ile Canlıya Alma (Production)
 ```bash
-docker build -t nexora-global .
-docker run -p 8000:8000 nexora-global
+docker build -t neseligelecek .
+docker run -p 8000:8000 neseligelecek
 ```
